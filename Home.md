@@ -1,7 +1,6 @@
 # subdomainx-bot wiki!
-```
-Every wiki page of each repository is about what I have learned by building this project, even just a simple thing.
-```
+> Notes: Every wiki page of each repository is about what I have learned by building this project, even just a simple thing.
+
 ## Telegram Bot
 ### Formatting message
 We can make the bot use markdown and HTML tags for styling messages by using `telegram.constants.ParseMode.HTML` also `telegram.constants.ParseMode.Markdown` in update or context, for example:
